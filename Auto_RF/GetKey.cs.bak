@@ -1,0 +1,53 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Auto_RF
+{
+    public partial class GetKey : Form
+    {
+        public GetKey()
+        {
+            InitializeComponent();
+        }
+        private void BtnSubmit_Click(object sender, EventArgs e)
+        {
+            String username = TxtUserName.Text;
+            String usermail = TxtUserMail.Text;
+
+            if ((username == "") || (usermail == ""))
+            {
+                String DialogMsg = "請輸入使用者及使用者信箱";
+                String DialogTitle = "欄位檢查";
+                MessageBox.Show(DialogMsg, DialogTitle, MessageBoxButtons.OKCancel, MessageBoxIcon.Warning);
+            }
+            else
+            {
+                string msg = LicenseTools.mailContent(username, usermail);
+                string comfirmMag = $"Double check:\r\nUser Name:{username}\r\nEmail:{usermail}";
+                if (MessageBox.Show(comfirmMag, "Please Double Check", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.No)
+                {
+                    return;
+                }
+                // MessageBox.Show($"mail msg:{msg}");
+                LicenseTools.sendAutomatedEmail(msg);
+                MessageBox.Show("Send mail finish.\nPlease wait for Mail to get license.");
+
+                this.Close();
+                this.Dispose();
+            }
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            this.Close();
+            this.Dispose();
+        }
+    }
+}

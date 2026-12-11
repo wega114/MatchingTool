@@ -1,0 +1,99 @@
+{\rtf1\ansi\ansicpg950\deff0\deflang1033\deflangfe1028{\fonttbl{\f0\fnil\fcharset0 Arial;}}
+\viewkind4\uc1\pard\lang1028\fs18 2021-04-07 15:31:27  [Log] : System Success\par
+2021-04-07 15:31:27  [Log] : Load Default config D:\\AutoRF\\Project\\cfg\\default.cfg\par
+2021-04-07 15:31:27  [Log] : Top Folder D:\\AutoRF\\Project\\\par
+2021-04-07 15:31:43  [Log] : Project Folder D:\\AutoRF\\Project\\Merlot\\\par
+2021-04-07 15:31:43  [Log] : Project config Folder D:\\AutoRF\\Project\\Merlot\\cfg\\\par
+2021-04-07 15:31:44  [Log] : Wireless Type Frequency table D:\\AutoRF\\Project\\Merlot\\cfg\\FreqTable\\LTE_Freq.csv\par
+2021-04-07 15:31:54  [Log] : Path Folder D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\\par
+2021-04-07 15:31:54  [Log] : Path File D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\LTE_B2_TRx__FL2000__U2504.csv\par
+2021-04-07 15:31:54  [Log] : Read measuremet file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\LTE_B2_TRx__FL2000__U2504.csv\par
+2021-04-07 15:31:54  [Log] : Time file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\time.csv\par
+2021-04-07 15:31:54  [Log] : Upload path D:\\AutoRF\\Project\\Merlot\\Merlot\par
+2021-04-07 15:32:09  [Log] : Project :Merlot\par
+2021-04-07 15:32:09  [Log] : Wireless Type :LTE\par
+2021-04-07 15:32:09  [Log] : Band :B2\par
+2021-04-07 15:32:09  [Log] : Path :Merlot\par
+2021-04-07 15:32:09  [Log] : Power supply :GPIB0::5::INSTR\par
+2021-04-07 15:32:09  [Log] : Network Analyzer :TCPIP0::192.168.1.25::inst0::INSTR\par
+2021-04-07 15:32:11  [Log] : Power supply connection is Successful!\par
+2021-04-07 15:32:11  [Log] : Power Supply connection is successful!\par
+2021-04-07 15:32:11  [Log] : Network Analyzer connect interface : TCPIP0::192.168.1.25::inst0::INSTR\par
+2021-04-07 15:32:11  [Log] : Network Analyzer connection is Successful!\par
+2021-04-07 15:32:11  [Log] : Network Analyzer connection is successful!\par
+2021-04-07 15:32:11  [Log] : Network Analyzer connect interface : TCPIP0::192.168.1.25::inst0::INSTR\par
+2021-04-07 15:32:12  [Log] : Network Analyzer connection is Successful!\par
+2021-04-07 15:32:12  [Log] : Power supply connection is Successful!\par
+2021-04-07 15:32:12  [Log] : Power supply output off\par
+2021-04-07 15:32:12  [Log] : Reset Power supply\par
+2021-04-07 15:32:12  [Log] : Power supply output on\par
+2021-04-07 15:32:12  [Log] : Set Voltage : 3.8V\par
+2021-04-07 15:32:12  [Log] : Set Current : 2A\par
+2021-04-07 15:32:12  [Log] : Waiting for port start\par
+2021-04-07 15:32:12  [Log] : COM11\par
+2021-04-07 15:32:12  [Log] : COM11 is found.\par
+2021-04-07 15:32:13  [Log] : QlibCommand is OK\par
+2021-04-07 15:32:13  [Log] : Reset Network Analyzer\par
+2021-04-07 15:32:14  [Log] : Setting is OK! --> Please start measuring.\par
+2021-04-07 15:32:54  [Log] : NA Holdon\par
+2021-04-07 15:32:55  [Log] : NA saveFile() cmd --> :MMEM:TRAN? "D:\\AutoRF\\tmp.s2p"\par
+2021-04-07 15:32:57  [Log] : NA saveFile() byte_array.Length = 1024\par
+2021-04-07 15:32:57  [Log] : NA saveFile() file_size = 206950\par
+2021-04-07 15:32:57  [Log] : Data save : D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\1.s2p\par
+2021-04-07 15:32:58  [Log] : NA saveFile() cmd --> :MMEM:TRAN? "D:\\AutoRF\\tmp.png"\par
+2021-04-07 15:33:00  [Log] : NA saveFile() byte_array.Length = 1024\par
+2021-04-07 15:33:00  [Log] : NA saveFile() file_size = 61777\par
+2021-04-07 15:33:00  [Log] : Reset Network Analyzer\par
+2021-04-07 15:33:01  [Log] : Start Frequency(MHz) = 1850000000\par
+2021-04-07 15:33:01  [Log] : Stop Frequency(MHz) = 1910000000\par
+2021-04-07 15:33:01  [Log] : NA setMarker() In Band frequency file : D:\\AutoRF\\Project\\Merlot\\cfg\\FreqTable\\LTE_Freq.csv\par
+2021-04-07 15:33:01  [Log] : B2 Marker point(MHz) : B2,1930,1960,1990,1850,1880,1910\par
+2021-04-07 15:33:03  [Log] : NA Holdon\par
+2021-04-07 15:33:07  [Log] : NA saveFile() cmd --> :MMEM:TRAN? "D:\\AutoRF\\tmp.s2p"\par
+2021-04-07 15:33:09  [Log] : NA saveFile() byte_array.Length = 207618\par
+2021-04-07 15:33:09  [Log] : NA saveFile() file_size = 207609\par
+2021-04-07 15:33:09  [Log] : Data save : D:\\AutoRF\\Project\\Merlot\\InBand\\TX\\LTE_B2_TRx__FL2000__U2504\\1.s2p\par
+2021-04-07 15:33:10  [Log] : NA saveFile() cmd --> :MMEM:TRAN? "D:\\AutoRF\\tmp.png"\par
+2021-04-07 15:33:12  [Log] : NA saveFile() byte_array.Length = 53608\par
+2021-04-07 15:33:12  [Log] : NA saveFile() file_size = 53599\par
+2021-04-07 15:33:12  [Log] : Reset Network Analyzer\par
+2021-04-07 15:33:15  [Log] : VISA status code = ERROR_ALLOC (0xBFFF003C hex, -1073807300 decimal)\par
+VI_ERROR_ALLOC: Insufficient system resources/memory\par
+2021-04-07 15:33:18  [Log] : Insufficient system resources to perform necessary memory allocation.\par
+2021-04-07 15:33:18  [Log] : D:\\AutoRF\\Project\\Merlot\\OutOfBand\\LTE_B2_TRx__FL2000__U2504\\1.s2p is not found.\par
+2021-04-07 15:33:18  [Log] : D:\\AutoRF\\Project\\Merlot\\OutOfBand\\LTE_B2_TRx__FL2000__U2504\\1.png is not found.\par
+2021-04-07 15:33:18  [Log] : Measurement save fail.\par
+2021-04-07 15:33:46  [Log] : Read measuremet file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\LTE_B2_TRx__FL2000__U2504.csv\par
+2021-04-07 15:33:46  [Log] : Time file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\time.csv\par
+2021-04-07 15:33:46  [Log] : Upload path D:\\AutoRF\\Project\\Merlot\\Merlot\par
+2021-04-07 15:33:46  [Log] : Read measuremet file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\LTE_B2_TRx__FL2000__U2504.csv\par
+2021-04-07 15:33:46  [Log] : Time file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\time.csv\par
+2021-04-07 15:33:46  [Log] : Upload path D:\\AutoRF\\Project\\Merlot\\Merlot\par
+2021-04-07 15:33:47  [Log] : Read measuremet file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\LTE_B2_TRx__FL2000__U2504.csv\par
+2021-04-07 15:33:47  [Log] : Time file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\time.csv\par
+2021-04-07 15:33:47  [Log] : Upload path D:\\AutoRF\\Project\\Merlot\\Merlot\par
+2021-04-07 15:33:47  [Log] : Read measuremet file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\LTE_B2_TRx__FL2000__U2504.csv\par
+2021-04-07 15:33:47  [Log] : Time file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B2_TRx__FL2000__U2504\\time.csv\par
+2021-04-07 15:33:47  [Log] : Upload path D:\\AutoRF\\Project\\Merlot\\Merlot\par
+2021-04-07 15:34:28  [Log] : Path Folder D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B5_TRx__U2201__U2504\\\par
+2021-04-07 15:34:28  [Log] : Path File D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B5_TRx__U2201__U2504\\LTE_B5_TRx__U2201__U2504.csv\par
+2021-04-07 15:34:28  [Log] : Read measuremet file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B5_TRx__U2201__U2504\\LTE_B5_TRx__U2201__U2504.csv\par
+2021-04-07 15:34:28  [Log] : Time file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B5_TRx__U2201__U2504\\time.csv\par
+2021-04-07 15:34:33  [Log] : Path Folder D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B5_Tx__U1800__U1900\\\par
+2021-04-07 15:34:33  [Log] : Path File D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B5_Tx__U1800__U1900\\LTE_B5_Tx__U1800__U1900.csv\par
+2021-04-07 15:34:33  [Log] : Read measuremet file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B5_Tx__U1800__U1900\\LTE_B5_Tx__U1800__U1900.csv\par
+2021-04-07 15:34:33  [Log] : Time file D:\\AutoRF\\Project\\Merlot\\InBand\\LTE_B5_Tx__U1800__U1900\\time.csv\par
+2021-04-07 15:34:43  [Log] : Project :Merlot\par
+2021-04-07 15:34:43  [Log] : Wireless Type :LTE\par
+2021-04-07 15:34:43  [Log] : Band :B5\par
+2021-04-07 15:34:43  [Log] : Path :Merlot\par
+2021-04-07 15:34:43  [Log] : Power supply :GPIB0::5::INSTR\par
+2021-04-07 15:34:43  [Log] : Network Analyzer :TCPIP0::192.168.1.25::inst0::INSTR\par
+2021-04-07 15:34:43  [Log] : Power supply connection is Successful!\par
+2021-04-07 15:34:43  [Log] : Power Supply connection is successful!\par
+2021-04-07 15:34:43  [Log] : Network Analyzer connect interface : TCPIP0::192.168.1.25::inst0::INSTR\par
+2021-04-07 15:34:44  [Log] : Insufficient system resources to perform necessary memory allocation.\par
+2021-04-07 15:34:44  [Log] : Network Analyzer connection is failed!\par
+\par
+}
+ 

@@ -1,0 +1,382 @@
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.csprojResolveAssemblyReference.cache
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.Form1.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.FreqTable.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.InstrumentSetting.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.ModifyData.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.NewProjectForm.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.Properties.Resources.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.csproj.GenerateResource.Cache
+D:\Wega\09.C#\Auto_RF\Auto_RF\bin\Debug\Auto_RF.exe
+D:\Wega\09.C#\Auto_RF\Auto_RF\bin\Debug\Auto_RF.pdb
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.exe
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.pdb
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.DeleteSTA.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.about.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Interop.AcroPDFLib.dll
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.csproj.ResolveComReference.cache
+D:\Wega\09.C#\Auto_RF\Auto_RF\bin\Debug\Interop.AcroPDFLib.dll
+D:\Wega\09.C#\Auto_RF\Auto_RF\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.Debug.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.Help.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.MeasureView.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.QRCTConfigModify.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.ReportData.resources
+D:\Wega\09.C#\Auto_RF\Auto_RF\bin\Debug\Ionic.Zip.dll
+D:\Wega\09.C#\Auto_RF\Auto_RF\obj\x86\Debug\Auto_RF.ReportUpload.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\Auto_RF.exe
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\Auto_RF.pdb
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\Ionic.Zip.dll
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\Ivi.Visa.dll
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\Ivi.Visa.xml
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\Interop.AcroPDFLib.dll
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.csproj.AssemblyReference.cache
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Interop.AcroPDFLib.dll
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.csproj.ResolveComReference.cache
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.about.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.addNote.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.DataList.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.Debug.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.DeleteSTA.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.Form1.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.FreqTable.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.Help.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.Instruments.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.InstrumentSetting.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.MeasureView.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.ModifyData.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.MPNDetail.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.NewProjectForm.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.Pre_cali.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.Properties.Resources.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.QRCTConfigModify.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.ReportData.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.ReportUpload.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.SaveStatus.resources
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.csproj.GenerateResource.cache
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CoreCompileInputs.cache
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CopyComplete
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.exe
+D:\Wega\091. C#2019\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.pdb
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\Auto_RF.exe
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\Auto_RF.pdb
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\Ionic.Zip.dll
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\Ivi.Visa.dll
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\Ivi.Visa.xml
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\Interop.AcroPDFLib.dll
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.csproj.AssemblyReference.cache
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Interop.AcroPDFLib.dll
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.csproj.ResolveComReference.cache
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.about.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.addNote.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.DataList.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.Debug.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.DeleteSTA.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.Form1.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.FreqTable.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.Help.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.Instruments.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.InstrumentSetting.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.MeasureView.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.ModifyData.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.MPNDetail.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.NewProjectForm.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.Pre_cali.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.Properties.Resources.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.QRCTConfigModify.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.ReportData.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.ReportUpload.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.SaveStatus.resources
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.csproj.GenerateResource.cache
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CoreCompileInputs.cache
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CopyComplete
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.exe
+D:\Wega\091. C#2019\AutoRF\Auto_RF_V1_7_20211117\Auto_RF\obj\x86\Debug\Auto_RF.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.csproj.AssemblyReference.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Interop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.csproj.ResolveComReference.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.about.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.addNote.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.DataList.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.Debug.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.DeleteSTA.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.Form1.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.FreqTable.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.Help.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.Instruments.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.InstrumentSetting.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.MeasureView.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.ModifyData.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.MPNDetail.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.NewProjectForm.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.Pre_cali.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.Properties.Resources.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.QRCTConfigModify.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.ReportData.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.ReportUpload.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.SaveStatus.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.csproj.GenerateResource.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CoreCompileInputs.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.exe
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\bin\Debug\Auto_RF.exe
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\bin\Debug\Auto_RF.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\bin\Debug\Ionic.Zip.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\bin\Debug\Ivi.Visa.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\bin\Debug\Ivi.Visa.xml
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\bin\Debug\Interop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V1_7_20211123\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CopyComplete
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\bin\Debug\Auto_RF.exe
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\bin\Debug\Auto_RF.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\bin\Debug\Ionic.Zip.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\bin\Debug\Ivi.Visa.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\bin\Debug\QC.QMSLPhone.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\bin\Debug\Ivi.Visa.xml
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\bin\Debug\QC.QMSLPhone.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\bin\Debug\Interop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.csproj.AssemblyReference.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Interop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.csproj.ResolveComReference.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.about.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.addNote.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.CircuitImage.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.DataList.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.Debug.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.DeleteSTA.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.Form1.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.FreqTable.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.Help.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.Instruments.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.InstrumentSetting.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.JsonToCSV.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.MeasureView.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.ModifyData.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.MPNDetail.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.NewPath.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.NewProjectForm.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.Pre_cali.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.Properties.Resources.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.QRCTConfigModify.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.ReportData.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.ReportUpload.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.Reuse_K.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.SaveStatus.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.csproj.GenerateResource.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CoreCompileInputs.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CopyComplete
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.exe
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_1_20220209\Auto_RF\obj\x86\Debug\Auto_RF.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\bin\Debug\Auto_RF.exe
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\bin\Debug\Auto_RF.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\bin\Debug\Ionic.Zip.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\bin\Debug\Ivi.Visa.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\bin\Debug\QC.QMSLPhone.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\bin\Debug\Ivi.Visa.xml
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\bin\Debug\QC.QMSLPhone.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\bin\Debug\Interop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.csproj.AssemblyReference.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Interop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.csproj.ResolveComReference.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.about.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.addNote.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.CircuitImage.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.DataList.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.Debug.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.DeleteSTA.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.Form1.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.FreqTable.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.Help.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.Instruments.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.InstrumentSetting.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.JsonToCSV.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.MeasureView.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.ModifyData.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.MPNDetail.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.NewPath.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.NewProjectForm.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.Pre_cali.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.Properties.Resources.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.QRCTConfigModify.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.ReportData.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.ReportUpload.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.Reuse_K.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.SaveStatus.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.csproj.GenerateResource.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CoreCompileInputs.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CopyComplete
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.exe
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_2_20220419\Auto_RF\obj\x86\Debug\Auto_RF.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\bin\Debug\Auto_RF.exe
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\bin\Debug\Auto_RF.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\bin\Debug\Ionic.Zip.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\bin\Debug\Ivi.Visa.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\bin\Debug\QC.QMSLPhone.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\bin\Debug\Ivi.Visa.xml
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\bin\Debug\QC.QMSLPhone.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\bin\Debug\Interop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.csproj.AssemblyReference.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Interop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.csproj.ResolveComReference.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.about.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.addNote.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.CircuitImage.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.DataList.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.Debug.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.DeleteSTA.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.Form1.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.FreqTable.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.Help.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.Instruments.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.InstrumentSetting.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.JsonToCSV.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.MeasureView.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.ModifyData.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.MPNDetail.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.NewPath.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.NewProjectForm.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.Pre_cali.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.Properties.Resources.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.QRCTConfigModify.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.ReportData.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.ReportUpload.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.Reuse_K.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.SaveStatus.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.csproj.GenerateResource.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CoreCompileInputs.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CopyComplete
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.exe
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_3_20220505\Auto_RF\obj\x86\Debug\Auto_RF.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\Auto_RF.exe.config
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\Auto_RF.exe
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\Auto_RF.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\EPPlus.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\EPPlus.Interfaces.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\EPPlus.System.Drawing.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\Ionic.Zip.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\Ivi.Visa.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\QC.QMSLPhone.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\EPPlus.xml
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\Ivi.Visa.xml
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\QC.QMSLPhone.pdb
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\Interop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\bin\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.csproj.AssemblyReference.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Interop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\AxInterop.AcroPDFLib.dll
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.csproj.ResolveComReference.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.about.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.addNote.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.BigPlot.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.CircuitImage.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.CreateVersion.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.DataList.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.Debug.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.DeleteSTA.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.Form1.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.FreqTable.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.GetKey.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.Help.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.Id.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.Instruments.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.InstrumentSetting.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.JsonToCSV.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.License.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.LTE_RF_Debug.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.MeasureView.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.ModifyData.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.MPNClass.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.MPNDetail.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.NewPath.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.NewProjectForm.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.Plot.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.Pre_cali.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.Properties.Resources.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.QRCTConfigModify.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.ReportData.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.ReportUpload.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.Reuse_K.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.SaveStatus.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.SelectData.resources
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.csproj.GenerateResource.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CoreCompileInputs.cache
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CopyComplete
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.exe
+D:\Wega\09.C#\AutoRF\Auto_RF_V2_8_20221125\Auto_RF\obj\x86\Debug\Auto_RF.pdb
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\Auto_RF.exe.config
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\Auto_RF.exe
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\Auto_RF.pdb
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\EPPlus.dll
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\EPPlus.System.Drawing.dll
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\Ionic.Zip.dll
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\Ivi.Visa.dll
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\Json.Net.dll
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\EPPlus.xml
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\Ivi.Visa.xml
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\QC.QMSLPhone.pdb
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\Interop.AcroPDFLib.dll
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\bin\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.csproj.AssemblyReference.cache
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Interop.AcroPDFLib.dll
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\AxInterop.AcroPDFLib.dll
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.csproj.ResolveComReference.cache
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.about.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.addNote.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.BigPlot.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.CircuitImage.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.CreateVersion.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.DataList.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.Debug.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.DeleteSTA.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.Form1.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.FreqTable.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.GetKey.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.GetReport.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.Help.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.Id.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.Instruments.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.InstrumentSetting.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.ZNBn_Setting.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.License.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.LTE_RF_Debug.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.MeasureView.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.ModifyData.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.MPNClass.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.MPNDetail.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.NewProjectForm.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.Plot.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.Pre_cali.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.Properties.Resources.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.QRCTConfigModify.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.ReportData.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.ReportUpload.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.Reuse_K.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.SaveStatus.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.SelectData.resources
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.csproj.GenerateResource.cache
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.csproj.CoreCompileInputs.cache
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.csproj.Up2Date
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.exe
+C:\Users\wegaw\OneDrive - Universal Global Scientific Industrial Corporation\old_D\01.Wega\09.C#\AutoRF\Auto_RF_V3_2\Auto_RF\obj\x86\Debug\Auto_RF.pdb
